@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+# Large raw dataset — do not commit, download per README (this is the only
+# thing that MUST be excluded; everything else below is your evidence and
+# should be committed so reviewers can see results without re-running).
+data/twcs.csv
+data/*.zip
+
+.env
+
+# NOTE: deliberately NOT ignoring data/threads.jsonl, eval/golden_set.csv,
+# eval/predictions_*.json, eval/metrics_*.json, eval/judge_*.json — these
+# are your actual evidence/results and should be committed.

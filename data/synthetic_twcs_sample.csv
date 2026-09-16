@@ -1,0 +1,37 @@
+tweet_id,author_id,inbound,created_at,text,response_tweet_id,in_response_to_tweet_id
+1,cust_1,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco my internet has been down since this morning, 3rd time this month!!",2.0,
+2,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user123 Sorry for the trouble! Can you DM us your account number so we can check the outage in your area?,3.0,1.0
+3,cust_1,True,Wed Jan 01 12:10:00 +0000 2020,@FakeTelco just DMed you,,2.0
+4,cust_4,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco why was I charged twice for my bill this month?,5.0,
+5,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,"@user456 That's not right, let's fix it. Please DM your account details and we'll issue a refund if it's a duplicate charge.",,4.0
+6,cust_6,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco your app keeps crashing every time I try to pay my bill,7.0,
+7,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user789 Sorry about that! Which phone/OS are you using? We're tracking a crash bug on the payments screen.,8.0,6.0
+8,cust_6,True,Wed Jan 01 12:10:00 +0000 2020,"@FakeTelco iPhone 14, iOS 17",,7.0
+9,cust_9,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco when is the new 5G plan launching in Mumbai?,10.0,
+10,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user321 Great question! We're rolling out 5G in Mumbai next month. Keep an eye on our page for the exact date!,,9.0
+11,cust_11,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco I've been on hold for 45 minutes, this is ridiculous",12.0,
+12,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user654 We're sorry for the wait! Please DM your number and a specialist will call you back within the hour.,,11.0
+13,cust_13,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco can you cancel my subscription? moving abroad,14.0,
+14,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user987 Sorry to see you go! Please DM your account number and we'll process the cancellation right away.,15.0,13.0
+15,cust_13,True,Wed Jan 01 12:10:00 +0000 2020,"@FakeTelco done, thanks for the quick help",,14.0
+16,cust_16,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco internet down again in Koramangala area, any ETA?",17.0,
+17,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,"@user111 We're aware of an outage in that area, our team is on it. Expected fix within 2 hours.",,16.0
+18,cust_18,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco billed for a plan I never signed up for, this is fraud",19.0,
+19,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user222 We take this seriously. Please DM your account number so we can investigate immediately.,20.0,18.0
+20,cust_18,True,Wed Jan 01 12:10:00 +0000 2020,"@FakeTelco sent, please resolve asap",,19.0
+21,cust_21,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco your customer care number just hangs up on me every time,22.0,
+22,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user333 Really sorry about that. DM us your number and a manager will personally call you back today.,,21.0
+23,cust_23,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco can I upgrade my data plan mid-cycle without penalty?,24.0,
+24,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user444 Yes! You can upgrade anytime and we'll prorate the difference. Want us to do it for you now?,25.0,23.0
+25,cust_23,True,Wed Jan 01 12:10:00 +0000 2020,@FakeTelco yes please go ahead,,24.0
+26,cust_26,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco app shows payment failed but money got deducted from my account,27.0,
+27,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,"@user555 Sorry about that! Please DM your transaction ID, we'll verify and refund within 3-5 business days if needed.",,26.0
+28,cust_28,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco wifi router keeps disconnecting every 10 mins, tried restarting already",29.0,
+29,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user666 Sounds like a hardware or line issue. Please DM your account number so we can schedule a technician visit.,,28.0
+30,cust_30,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco is there a student discount on the premium plan?,31.0,
+31,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user777 Yes! Students get 20% off the premium plan with a valid student ID. DM us to apply the discount.,,30.0
+32,cust_32,True,Wed Jan 01 12:00:00 +0000 2020,"@FakeTelco extremely disappointed, been a customer for 10 years and still no resolution on my complaint from last week",33.0,
+33,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user888 We're very sorry to hear this. Please DM your complaint reference number so we can escalate this immediately.,34.0,32.0
+34,cust_32,True,Wed Jan 01 12:10:00 +0000 2020,@FakeTelco reference number is REF-88213,,33.0
+35,cust_35,True,Wed Jan 01 12:00:00 +0000 2020,@FakeTelco can you tell me the data balance check code?,36.0,
+36,FakeTelco,False,Wed Jan 01 12:05:00 +0000 2020,@user999 Sure! Dial *123# to check your remaining data balance anytime.,,35.0

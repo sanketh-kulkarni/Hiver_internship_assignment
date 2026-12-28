@@ -6,13 +6,9 @@ resolved similar issues, and decides whether to auto-handle or escalate to
 a human — with a stated reason.
 
 Brand used: **[FILL IN — e.g. AmazonHelp, AppleSupport, etc.]**
-
 ---
-
 ## Quickstart (reproduce headline results in <15 min)
-
 ### 1. Setup (2 min)
-
 ```bash
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
@@ -24,7 +20,6 @@ then:
 ```bash
 export GROQ_API_KEY="your-key-here"
 ```
-
 ### 2. Get the dataset (3-5 min)
 
 Download `twcs.csv` from Kaggle:
